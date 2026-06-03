@@ -1,16 +1,27 @@
-## Hi there 👋
+Hey there, I'm Darsh 👋
+I'm a curious developer and lifelong learner who loves working across the stack, from wrangling databases and writing backend logic to building interfaces people actually enjoy using. 
+Currently sharpening my skills and open to exciting opportunities where I can grow fast and contribute meaningfully.
 
-<!--
-**CallmeDarsh/CallmeDarsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ What I work with:
 
-Here are some ideas to get you started:
+Languages:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+· Python 
+· JavaScript
+· Java
+· C# / C++
+· SQL
+
+Areas I enjoy:
+
+· Data & ML / AI
+· Building things from scratch and figuring out how they work
+
+
+🌱 Currently learning
+There's always something new on the list. Right now I'm deepening my understanding across systems programming, data pipelines, and AI/ML workflows. I learn best by doing!
+
+📫 Let's connect
+I'm actively looking for opportunities; whether that's junior roles, freelance projects, or collaborations.
+
+"The best way to learn is to build something you care about."
